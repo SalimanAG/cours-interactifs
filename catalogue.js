@@ -110,12 +110,12 @@ window.CATALOGUE = {
           titre: "Programmation dynamique",
           source: "TD1",
           priorite: 3,
-          resume: "Restaurants sur l'autoroute ; sac à dos à valeurs entières : récurrence OPT(i, V), table, complexité pseudo-polynomiale ; entraînement sur instances au hasard.",
+          resume: "Sac à dos à valeurs entières : récurrence OPT(i, V), table, complexité pseudo-polynomiale ; entraînement sur instances au hasard ; restaurants sur l'autoroute.",
           contenus: [
-            { type: "lecon", id: "restaurants", titre: "Sur l'autoroute du profit", fichier: "matieres/advanced-algorithms/lecons/restaurants.html", etapes: 6 },
             { type: "lecon", id: "sac-a-dos-recurrence", titre: "Sac à dos : construire la récurrence", fichier: "matieres/advanced-algorithms/lecons/sac-a-dos-recurrence.html", etapes: 9 },
             { type: "atelier", id: "table-sac-a-dos", titre: "Remplir la table OPT(i, V) du sac à dos", fichier: "matieres/advanced-algorithms/ateliers/table-sac-a-dos.html", etapes: 4 },
             { type: "atelier", id: "entrainement-prog-dyn", titre: "Entraînement : instances tirées au hasard", fichier: "matieres/advanced-algorithms/ateliers/entrainement-prog-dyn.html", etapes: 2 },
+            { type: "lecon", id: "restaurants", titre: "Sur l'autoroute du profit", fichier: "matieres/advanced-algorithms/lecons/restaurants.html", etapes: 6 },
             { type: "cartes", id: "prog-dyn", titre: "Programmation dynamique", fichier: "matieres/advanced-algorithms/cartes/prog-dyn.js" },
             { type: "test", id: "test-prog-dyn", titre: "Test — Programmation dynamique", fichier: "matieres/advanced-algorithms/tests/test-prog-dyn.js" }
           ]

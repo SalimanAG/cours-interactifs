@@ -1,6 +1,6 @@
 /* Atelier : entraînement sur des instances tirées au hasard (TD1).
-   1. Restaurants sur l'autoroute : p(i), OPT(j), placement.
-   2. Sac à dos à valeurs entières : table OPT(i, V), valeur optimale, objets. */
+   1. Sac à dos à valeurs entières : table OPT(i, V), valeur optimale, objets.
+   2. Restaurants sur l'autoroute : p(i), OPT(j), placement. */
 (function () {
   "use strict";
   var el = Site.el;
@@ -157,19 +157,19 @@
 
   var etapes = [
     {
+      titre: "Sac à dos : une instance au hasard",
+      texte: "<p>Quatre objets à valeurs entières. OPT(i, V) = poids minimum d'un sac de valeur ≥ V avec les objets 1…i.</p>" +
+        "<div class='formule lignes'>V > Σ_{j&lt;i} vⱼ : OPT(i, V) = wᵢ + OPT(i − 1, max{0, V − vᵢ})\nsinon : OPT(i, V) = min{ OPT(i − 1, V), wᵢ + OPT(i − 1, max{0, V − vᵢ}) }</div>",
+      objectif: "Remplir la table, donner la valeur optimale et un sac optimal.",
+      installer: function (zone, api) { var z = el("div"); zone.appendChild(z); exerciceSac(z, api); }
+    },
+    {
       titre: "Restaurants : une instance au hasard",
       texte: "<p>Six aires, positions xᵢ en km et revenus rᵢ. Deux restaurants doivent être à au moins 50 km. Remplis p(i) (0 s'il n'y a pas d'aire assez loin avant i), puis OPT(i), " +
         "puis touche les aires d'un placement optimal.</p>" +
         "<div class='formule'>OPT(0) = 0     OPT(j) = max{ OPT(j − 1), rⱼ + OPT(p(j)) }</div>",
       objectif: "Résoudre une instance entière (p, OPT et placement).",
       installer: function (zone, api) { var z = el("div"); zone.appendChild(z); exerciceRestau(z, api); }
-    },
-    {
-      titre: "Sac à dos : une instance au hasard",
-      texte: "<p>Quatre objets à valeurs entières. OPT(i, V) = poids minimum d'un sac de valeur ≥ V avec les objets 1…i.</p>" +
-        "<div class='formule lignes'>V > Σ_{j&lt;i} vⱼ : OPT(i, V) = wᵢ + OPT(i − 1, max{0, V − vᵢ})\nsinon : OPT(i, V) = min{ OPT(i − 1, V), wᵢ + OPT(i − 1, max{0, V − vᵢ}) }</div>",
-      objectif: "Remplir la table, donner la valeur optimale et un sac optimal.",
-      installer: function (zone, api) { var z = el("div"); zone.appendChild(z); exerciceSac(z, api); }
     }
   ];
 
