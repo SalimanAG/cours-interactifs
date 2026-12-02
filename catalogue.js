@@ -110,10 +110,12 @@ window.CATALOGUE = {
           titre: "Programmation dynamique",
           source: "TD1",
           priorite: 3,
-          resume: "Restaurants sur l'autoroute, sac à dos à valeurs entières, complexité pseudo-polynomiale.",
+          resume: "Restaurants sur l'autoroute ; sac à dos à valeurs entières : récurrence OPT(i, V), table, complexité pseudo-polynomiale ; entraînement sur instances au hasard.",
           contenus: [
             { type: "lecon", id: "restaurants", titre: "Sur l'autoroute du profit", fichier: "matieres/advanced-algorithms/lecons/restaurants.html", etapes: 6 },
+            { type: "lecon", id: "sac-a-dos-recurrence", titre: "Sac à dos : construire la récurrence", fichier: "matieres/advanced-algorithms/lecons/sac-a-dos-recurrence.html", etapes: 9 },
             { type: "atelier", id: "table-sac-a-dos", titre: "Remplir la table OPT(i, V) du sac à dos", fichier: "matieres/advanced-algorithms/ateliers/table-sac-a-dos.html", etapes: 4 },
+            { type: "atelier", id: "entrainement-prog-dyn", titre: "Entraînement : instances tirées au hasard", fichier: "matieres/advanced-algorithms/ateliers/entrainement-prog-dyn.html", etapes: 2 },
             { type: "cartes", id: "prog-dyn", titre: "Programmation dynamique", fichier: "matieres/advanced-algorithms/cartes/prog-dyn.js" },
             { type: "test", id: "test-prog-dyn", titre: "Test — Programmation dynamique", fichier: "matieres/advanced-algorithms/tests/test-prog-dyn.js" }
           ]
@@ -135,8 +137,9 @@ window.CATALOGUE = {
           titre: "Révision générale",
           source: "Tous les cours",
           priorite: 3,
-          resume: "Un examen blanc en QCM sur tout le cours ; en cas d'erreur, le bilan renvoie à la leçon à revoir.",
+          resume: "Un QCM blanc ciblé programmation dynamique et sac à dos, et un examen blanc sur tout le cours ; en cas d'erreur, le bilan renvoie à la leçon à revoir.",
           contenus: [
+            { type: "test", id: "blanc-sac-a-dos", titre: "QCM blanc — programmation dynamique et sac à dos", fichier: "matieres/advanced-algorithms/tests/blanc-sac-a-dos.js" },
             { type: "test", id: "examen-blanc", titre: "Examen blanc", fichier: "matieres/advanced-algorithms/tests/examen-blanc.js" }
           ]
         }
