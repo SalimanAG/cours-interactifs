@@ -411,6 +411,19 @@ window.CATALOGUE = {
       description: "Neural Language Processing : rappels ML/DL, encodage du texte (sac de mots, TF-IDF, embeddings), réseaux récurrents (RNN, LSTM, GRU) et attention. Évaluation : examen écrit (sur les TP et le code), TP déposés chaque semaine, projet personnel.",
       chapitres: [
         {
+          id: "examen-7-decembre",
+          titre: "Examen du 7 décembre — révision finale",
+          source: "Annonce : tous les cours et TP du semestre · 1 h 30, sur papier, sans document",
+          priorite: 3,
+          resume: "Ordre conseillé : l'examen blanc pour repérer tes points faibles, refaire les leçons indiquées, puis les cartes. Les tests des chapitres Transformers et LLMs complètent les quiz blancs des cours 1 à 3.",
+          contenus: [
+            { type: "test", id: "examen-blanc", titre: "Examen blanc — les 5 cours (25 questions)", fichier: "matieres/nlp-deep-learning/tests/examen-blanc.js" },
+            { type: "cartes", id: "quiz-essentiel", titre: "L'essentiel des cours 1 à 3 (34 cartes)", fichier: "matieres/nlp-deep-learning/cartes/quiz-essentiel.js" },
+            { type: "cartes", id: "transformers", titre: "Transformers et auto-attention", fichier: "matieres/nlp-deep-learning/cartes/transformers.js" },
+            { type: "cartes", id: "llms", titre: "Les LLMs", fichier: "matieres/nlp-deep-learning/cartes/llms.js" }
+          ]
+        },
+        {
           id: "prerequis",
           titre: "Prérequis — mise à niveau (hors diapos)",
           source: "Prérequis annoncés sur Moodle : algèbre linéaire, probabilités, statistiques",
@@ -520,7 +533,7 @@ window.CATALOGUE = {
             { type: "lecon", id: "transformers-limites", titre: "Forces et limites", fichier: "matieres/nlp-deep-learning/lecons/transformers-limites.html", etapes: 4 },
             { type: "atelier", id: "attention-main", titre: "L'attention à la main", fichier: "matieres/nlp-deep-learning/ateliers/attention-main.html", etapes: 6 },
             { type: "atelier", id: "code-td-hugging-face", titre: "Code du TD Hugging Face (DistilBERT)", fichier: "matieres/nlp-deep-learning/ateliers/code-td-hugging-face.html", etapes: 6 },
-            { type: "atelier", id: "code-lab-lora", titre: "Code du Lab : features gelées vs LoRA", fichier: "matieres/nlp-deep-learning/ateliers/code-lab-lora.html", etapes: 6 },
+            { type: "atelier", id: "code-lab-lora", titre: "Code du Lab : features gelées vs LoRA", fichier: "matieres/nlp-deep-learning/ateliers/code-lab-lora.html", etapes: 7 },
             { type: "cartes", id: "transformers", titre: "Transformers et auto-attention", fichier: "matieres/nlp-deep-learning/cartes/transformers.js" },
             { type: "cartes", id: "transformers-pratique", titre: "Transformers en pratique (Hugging Face)", fichier: "matieres/nlp-deep-learning/cartes/transformers-pratique.js" },
             { type: "test", id: "test-transformers", titre: "Test : Transformers (20 questions)", fichier: "matieres/nlp-deep-learning/tests/test-transformers.js" }
@@ -529,10 +542,19 @@ window.CATALOGUE = {
         {
           id: "llms",
           titre: "LLMs",
-          source: "Cours pas encore publié sur Moodle",
+          source: "CM « Large Language Model » (67 diapos) · Lab Ollama (identification de langue par prompting)",
           priorite: 2,
-          resume: "À venir : sera construit quand le cours sera disponible.",
-          contenus: []
+          resume: "Pré-entraînement causal ; chaîne données → fondation → fine-tuning → alignement ; PEFT, RLHF, DPO ; décodage (greedy, beam, température, top-k, top-p) ; prompting (few-shot, chain-of-thought, templates) ; sûreté, RAG, agents ; Lab Ollama.",
+          contenus: [
+            { type: "lecon", id: "pre-entrainement-llm", titre: "Du pré-entraînement au LLM", fichier: "matieres/nlp-deep-learning/lecons/pre-entrainement-llm.html", etapes: 5 },
+            { type: "lecon", id: "adapter-aligner-llm", titre: "Adapter et aligner : fine-tuning, PEFT, RLHF, DPO", fichier: "matieres/nlp-deep-learning/lecons/adapter-aligner-llm.html", etapes: 5 },
+            { type: "lecon", id: "decodage-texte", titre: "Générer du texte : stratégies de décodage", fichier: "matieres/nlp-deep-learning/lecons/decodage-texte.html", etapes: 7 },
+            { type: "lecon", id: "prompting", titre: "Prompting : contexte, exemples, templates", fichier: "matieres/nlp-deep-learning/lecons/prompting.html", etapes: 5 },
+            { type: "lecon", id: "defis-llm", titre: "Sûreté, raisonnement, RAG, agents", fichier: "matieres/nlp-deep-learning/lecons/defis-llm.html", etapes: 6 },
+            { type: "atelier", id: "code-lab-ollama", titre: "Code du Lab Ollama : prompts, validation, évaluation", fichier: "matieres/nlp-deep-learning/ateliers/code-lab-ollama.html", etapes: 6 },
+            { type: "cartes", id: "llms", titre: "Les LLMs", fichier: "matieres/nlp-deep-learning/cartes/llms.js" },
+            { type: "test", id: "test-llms", titre: "Test : LLMs (20 questions)", fichier: "matieres/nlp-deep-learning/tests/test-llms.js" }
+          ]
         }
       ]
     },

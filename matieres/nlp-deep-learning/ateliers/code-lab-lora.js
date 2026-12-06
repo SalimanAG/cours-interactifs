@@ -72,6 +72,19 @@
       }
     },
     {
+      titre: "Entraîner avec LoRA : gradients et logits",
+      texte: "<p>Version révisée du Lab. Pendant l'entraînement LoRA, le <b>Trainer</b> fait le passage avant, calcule l'entropie croisée à partir des <b>logits</b> (B, C) et des étiquettes entières (B,), rétropropage et met à jour les paramètres entraînables : <b>adaptateurs + tête</b> de classification.</p>",
+      objectif: "Juger quatre affirmations.",
+      installer: function (zone, api) {
+        Exercices.vraiFaux(zone, { items: [
+          { texte: "Pendant l'entraînement LoRA, on peut envelopper le passage avant dans torch.no_grad().", vrai: false, explication: "Sans graphe de calcul, pas de gradient pour les adaptateurs : ne pas mettre à jour W₀ n'est pas la même chose que ne pas enregistrer le calcul." },
+          { texte: "Le nombre de paramètres entraînables compte les adaptateurs et la tête.", vrai: true },
+          { texte: "Il faut une softmax avant argmax(axis=1) pour obtenir la classe prédite.", vrai: false, explication: "L'argmax des logits donne la même classe." },
+          { texte: "1 % de paramètres entraînables ne veut pas dire 1 % de la mémoire : les poids gelés et les activations restent en mémoire.", vrai: true }
+        ], surReussite: function () { api.valider("Si le rang r double, le nombre de paramètres des adaptateurs double, pas celui de la tête."); } });
+      }
+    },
+    {
       titre: "Comparer honnêtement",
       texte: "<p>Le Lab compare A et B sur le même découpage, avec accuracy, macro-F1 et matrice de confusion normalisée par ligne.</p>",
       objectif: "Juger quatre affirmations.",
@@ -79,7 +92,8 @@
         Exercices.vraiFaux(zone, { items: [
           { texte: "Normalisée par ligne (vraies classes), la diagonale donne le rappel de chaque classe.", vrai: true },
           { texte: "LoRA adapte les représentations de l'encodeur, pas les features gelées.", vrai: true },
-          { texte: "Un écart d'un point sur un petit jeu de test suffit à conclure.", vrai: false, explication: "" },
+          { texte: "Un écart d'un point sur un petit jeu de validation suffit à conclure.", vrai: false, explication: "" },
+          { texte: "La comparaison isole l'effet causal de LoRA.", vrai: false, explication: "Les deux pipelines diffèrent aussi par le classifieur : c'est une comparaison de pipelines complets." },
           { texte: "Les deux stratégies doivent être évaluées sur le même jeu de test.", vrai: true }
         ], surReussite: function () { api.valider("Il faut aussi tenir compte du coût (temps, mémoire, paramètres entraînés), pas seulement du score."); } });
       }
