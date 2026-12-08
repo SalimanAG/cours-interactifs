@@ -44,6 +44,7 @@ socle/
   js/tablepd.js       Table de programmation dynamique à remplir case par case (dépendances encadrées)
   js/grille.js        Grille de puzzle cliquable (carré latin, inégalités, Binairo…) : doublons, signes
   js/frise.js         Intervalles de temps sur une frise, cliquables (sélection d'activités, ordonnancement)
+  js/domaines.js      Domaines des variables d'un CSP (valeurs barrées, affectées) + filtrage AC-3 (Domaines.ac3)
   js/vecteurs.js      Plan 2D : vecteurs et points déplaçables au doigt, angle ; produit scalaire, norme, cosinus
   js/matrice.js       Matrice étiquetée : cases surlignables, cliquables ou à remplir (document–terme, confusion, lots…)
   js/jetons.js        Découper un texte en tokens en touchant les frontières ; rangées alignées tokens / IDs / masque
@@ -72,7 +73,7 @@ matieres/<matiere>/
   js/                 Modèles propres à la matière (ex. contraction.js, parcours.js)
 ```
 
-Les briques `grille.js`, `frise.js`, `vecteurs.js`, `matrice.js`, `jetons.js`, `grille-comptee.js`, `kripke.js`, `neurone.js`, `confusion.js`, `convolution.js`, `reseau.js`, `boucle-agent.js` et `pipeline-rag.js` injectent leur propre CSS (balise `<style>` créée une seule fois),
+Les briques `grille.js`, `frise.js`, `domaines.js`, `vecteurs.js`, `matrice.js`, `jetons.js`, `grille-comptee.js`, `kripke.js`, `neurone.js`, `confusion.js`, `convolution.js`, `reseau.js`, `boucle-agent.js` et `pipeline-rag.js` injectent leur propre CSS (balise `<style>` créée une seule fois),
 construit uniquement avec les variables de `theme.css` : rien à ajouter dans `composants.css`.
 
 Conventions visuelles : texte en serif, police à chasse fixe uniquement pour le code et

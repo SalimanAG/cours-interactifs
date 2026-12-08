@@ -675,7 +675,7 @@ window.CATALOGUE = {
           priorite: 2,
           resume: "Problème et instance, décision et optimisation, preuve d'optimalité, P vs NP, explosion combinatoire (2ⁿ interrupteurs, coloration).",
           contenus: [
-            { type: "lecon", id: "decision-optimisation", titre: "Décision, optimisation et explosion combinatoire", fichier: null },
+            { type: "lecon", id: "decision-optimisation", titre: "Décision, optimisation et explosion combinatoire", fichier: "matieres/problem-solving/lecons/decision-optimisation.html", etapes: 6 },
             { type: "cartes", id: "intro", titre: "Introduction", fichier: "matieres/problem-solving/cartes/intro.js" }
           ]
         },
@@ -699,7 +699,7 @@ window.CATALOGUE = {
           resume: "Choix localement optimal, heuristique ; rendu de monnaie, sac à dos fractionnaire et 0-1, sélection d'activités (fin croissante, preuve par échange).",
           contenus: [
             { type: "lecon", id: "selection-activites", titre: "Gloutons : la sélection d'activités", fichier: "matieres/problem-solving/lecons/selection-activites.html", etapes: 7 },
-            { type: "atelier", id: "gloutons-atelier", titre: "Monnaie, sac à dos, faire le plein", fichier: null },
+            { type: "atelier", id: "gloutons-atelier", titre: "Monnaie, sac à dos, faire le plein", fichier: "matieres/problem-solving/ateliers/gloutons-atelier.html", etapes: 4 },
             { type: "cartes", id: "gloutons", titre: "Algorithmes gloutons", fichier: "matieres/problem-solving/cartes/gloutons.js" }
           ]
         },
@@ -710,7 +710,7 @@ window.CATALOGUE = {
           priorite: 2,
           resume: "Solution initiale, voisinage, marche aléatoire, descente et minima locaux, redémarrages, tabou, recherche locale par contraintes (n-reines).",
           contenus: [
-            { type: "lecon", id: "cbls-reines", titre: "Recherche locale sur les n-reines", fichier: null },
+            { type: "lecon", id: "cbls-reines", titre: "Recherche locale sur les n-reines", fichier: "matieres/problem-solving/lecons/cbls-reines.html", etapes: 7 },
             { type: "cartes", id: "recherche-locale", titre: "Recherche locale", fichier: "matieres/problem-solving/cartes/recherche-locale.js" }
           ]
         },
@@ -721,10 +721,10 @@ window.CATALOGUE = {
           priorite: 3,
           resume: "Générer et tester, forward checking, propagation + exploration, support, BC et GAC, heuristiques dom/deg, alldifferent (couplage, intervalle de Hall), gcc.",
           contenus: [
-            { type: "lecon", id: "filtrage-exploration", titre: "Filtrer puis explorer", fichier: null },
-            { type: "lecon", id: "alldifferent", titre: "La contrainte alldifferent", fichier: null },
-            { type: "atelier", id: "propagation-main", titre: "Propager à la main", fichier: null },
-            { type: "cartes", id: "ppc", titre: "Programmation par contraintes", fichier: null }
+            { type: "lecon", id: "filtrage-exploration", titre: "Filtrer puis explorer", fichier: "matieres/problem-solving/lecons/filtrage-exploration.html", etapes: 8 },
+            { type: "lecon", id: "alldifferent", titre: "La contrainte alldifferent", fichier: "matieres/problem-solving/lecons/alldifferent.html", etapes: 8 },
+            { type: "atelier", id: "propagation-main", titre: "Propager à la main", fichier: "matieres/problem-solving/ateliers/propagation-main.html", etapes: 4 },
+            { type: "cartes", id: "ppc", titre: "Programmation par contraintes", fichier: "matieres/problem-solving/cartes/ppc.js" }
           ]
         },
         {
@@ -734,8 +734,8 @@ window.CATALOGUE = {
           priorite: 1,
           resume: "Self-driving rides (glouton puis recherche locale tabou) ; Streaming videos (glouton par requêtes, par regret).",
           contenus: [
-            { type: "atelier", id: "self-driving", titre: "Self-driving rides : glouton puis tabou", fichier: null },
-            { type: "atelier", id: "streaming", titre: "Streaming videos : glouton et regret", fichier: null }
+            { type: "atelier", id: "self-driving", titre: "Self-driving rides : glouton puis tabou", fichier: "matieres/problem-solving/ateliers/self-driving.html", etapes: 4 },
+            { type: "atelier", id: "streaming", titre: "Streaming videos : glouton et regret", fichier: "matieres/problem-solving/ateliers/streaming.html", etapes: 4 }
           ]
         },
         {
